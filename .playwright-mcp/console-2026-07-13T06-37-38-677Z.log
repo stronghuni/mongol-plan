@@ -1,0 +1,28 @@
+[    3025ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    3163ms] [LOG] [HMR] connected @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    3322ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    3343ms] [LOG] [Fast Refresh] done in 131ms @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    7436ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    7477ms] [LOG] [Fast Refresh] done in 142ms @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[   80657ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[   81660ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[   82670ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[   83331ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[   83672ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[   84673ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[   87326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[   89676ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[   91327ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[   94681ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[   95326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[   99326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[   99684ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[  103327ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[  104688ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[  107326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[  109693ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[  111326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[  114700ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[  115325ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[  119326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/list:0
+[  119705ms] [ERROR] WebSocket connection to 'ws://localhost:3001/_next/webpack-hmr?id=JStKGI3ydFQkJLiOb91pW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
